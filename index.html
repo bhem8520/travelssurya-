@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surya Travels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <h1>Surya Travels</h1>
+  <p>Premium & Safe Family Travel • Bhupalpally</p>
+  <class="telugu">
+    <h3>ప్రముఖమైన & భద్రమైన కుటుంబ ప్రయాణం</h3>
+</header>
+
+<!-- Contact Button -->
+<section class="cta">
+  <a href="#contact">
+    <button class="cta-btn">📞 Contact Me</button>
+  </a>
+</section>
+
+
+<!-- Cars -->
+<section class="section">
+  <h2>Our Cars</h2>
+  <p class="telugu">మా వాహనాలు</p>
+
+  <div class="cards">
+    <div class="card">
+      <img src="images/dzire.jpeg" alt="">
+      <h3>Swift Dzire</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/ertiga.jpeg" alt=" ertiga">
+      <h3>Ertiga</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/enovo.jpeg" alt="">
+      <h3>Innova</h3>
+    </div>
+  </div>
+</section>
+
+<!-- Pickup -->
+<section class="section dark">
+  <h2>Easy Pickup</h2>
+  <p class="telugu">సులభమైన పికప్ సౌకర్యం</p>
+
+  <a class="map-link"
+     href="https://maps.app.goo.gl/YQ2oienJwJRqKPq8A?g_st=aw"
+     target="_blank">
+    📍 Open Pickup Location in Google Maps
+  </a>
+</section>
+
+<!-- Driver -->
+<section class="section">
+  <h2>C/O</h2>
+  <h2>RAVINDER BHEMARAPU</h2>
+
+  <div class="profile">
+    <p>
+      15+ years of calm, safe, and responsible driving experience.
+      Trusted by families for local & long-distance travel.
+    </p>
+    <p class="telugu">
+      15 సంవత్సరాలకు పైగా సురక్షితమైన డ్రైవింగ్ అనుభవం.
+      కుటుంబ ప్రయాణానికి విశ్వసనీయుడు.
+    </p>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section dark">
+  <h2>Customer Reviews</h2>
+  <p class="telugu">ప్రయాణ అనుభవాలు</p>
+
+  <div class="review-box" id="review">
+    ⭐⭐⭐⭐⭐ <br>
+    Very safe and comfortable journey with family.
+  </div>
+</section>
+
+ <!-- Booking Schedule -->
+<section class="section">
+  <h2>Schedule Your Ride</h2>
+  <p class="telugu">మీ ప్రయాణాన్ని ముందుగా బుక్ చేయండి</p>
+
+  <form id="bookingForm" class="booking-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="text" id="pickup" placeholder="Pickup Location" required>
+    <input type="text" id="drop" placeholder="Drop Location" required>
+
+    <label>Date</label>
+    <input type="date" id="date" required>
+
+    <label>Time</label>
+    <input type="time" id="time" required>
+
+    <select id="rideType">
+      <option>Local Ride</option>
+      <option>Long Distance Ride</option>
+    </select>
+
+    <textarea id="message" placeholder="Additional Message (optional)"></textarea>
+
+    <div class="btn-group">
+      <button type="button" onclick="sendWhatsApp()">Send via WhatsApp</button>
+      <button type="button" onclick="sendEmail()">Send via Email</button>
+    </div>
+  </form>
+</section>
+
+<!-- Contact Section -->
+<section class="section dark" id="contact">
+  <h2>Contact Us</h2>
+  <p class="telugu">మమ్మల్ని సంప్రదించండి</p>
+
+  <div class="contact-card animate-contact">
+  <p class="contact-name">👤 Ravinder</p>
+
+  <p>
+    📞 
+    <a href="tel:9948408949">9948408949</a> /
+    <a href="tel:9666389958">9666389958</a>
+  </p>
+
+  <p>📍 Bhupalpally</p>
+</div>
+
+
+
+
+
+<!-- Footer -->
+<footer class="footer">
+  © 2026 Surya Travels • Trusted Family Rides
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
